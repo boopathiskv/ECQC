@@ -183,5 +183,5 @@ if (!dataStr) {
   else renderProfile(data);
 }
 document.querySelector('.logo-text').addEventListener('click', () => {
-  window.location.href = 'https://emergencycontactsdetails.github.io/EmergencyContactQRCode/';
+  window.location.href = 'https://boopathiskv.github.io/ECQC/';
 });
